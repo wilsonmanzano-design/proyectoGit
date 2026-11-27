@@ -3,4 +3,9 @@ public class Proyecto {
         System.out.println("Hola");
         System.out.println("Bienvenido a git ");
     }
+
+    public static void funcionalidadRama(){
+        System.out.println();
+        System.out.println();
+    }
 }
