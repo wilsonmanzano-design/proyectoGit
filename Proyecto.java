@@ -2,6 +2,7 @@ public class Proyecto {
     public static void main(String[] args) {
         System.out.println("Hola");
         System.out.println("Bienvenido a git ");
+        System.err.println();
     }
 
     public static void funcionalidadRama(){
