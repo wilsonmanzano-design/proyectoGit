@@ -13,5 +13,6 @@ public class Proyecto {
     }
     public static void funcionNueva(){
         System.out.println("");
+        System.out.println();
     }
 }
